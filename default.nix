@@ -3,6 +3,7 @@
   imports = [
     ./plugins.nix
     ./remap.nix
+    ./languages.nix
   ];
 
   vim = {
