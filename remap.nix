@@ -4,16 +4,13 @@
   vim = {
     globals.mapleader = " ";
     keymaps = [
-      {
-        key="<leader>pv";
-        mode = "n";
-        action = ":NvimTreeToggle";
-      }
+        {
+            key = "-";
+            mode = "n";
+            action = "<cmd>Oil<CR>";
+            desc = "Open parent directory";
+        } 
     ];
-    telescope.mappings = {
-      
-    };
-
   };
 
 
